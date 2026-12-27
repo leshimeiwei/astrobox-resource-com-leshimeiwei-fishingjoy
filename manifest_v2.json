@@ -1,0 +1,92 @@
+{
+  "item": {
+    "id": "com.leshimeiwei.fishingjoy",
+    "restype": "quick_app",
+    "name": "捕鱼达人",
+    "description": "经典捕鱼，抬腕即玩。超还原海底鱼阵与捕获演出，轻点瞄准、按住连射、拖动追鱼，流畅操作。\n\n三大渔场、18种鱼、激光与闪电等特殊武器，金海星、鱼王宝箱、图鉴与成就，超耐玩！经典和休闲两种模式独立存档。胶囊屏横屏游玩，方表、圆表及 Pro 手环分别适配。\n\n0.4.3：优化连射与命中反馈、切场表现，修复慢读档与退出落盘问题。\n\n非官方适配，原作相关权利归权利人所有。游戏金币仅供娱乐，不可充值或提现。模拟演示画面仅供参考。",
+    "preview": [
+      "media/preview_01.gif",
+      "media/preview_02.gif",
+      "media/preview_03.gif",
+      "media/preview_04.gif",
+      "media/preview_05.gif",
+      "media/preview_06.gif",
+      "media/preview_07.jpg",
+      "media/preview_08.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover_3x2.webp",
+    "author": [
+      {
+        "name": "leshimeiwei",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_Watch5_6_432x514_0.4.3.rpk",
+      "versionCode": 8
+    },
+    "xmrw5xring": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_Watch5_6_432x514_0.4.3.rpk",
+      "versionCode": 8
+    },
+    "xmrw6": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_Watch5_6_432x514_0.4.3.rpk",
+      "versionCode": 8
+    },
+    "xmb10": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_Band10_11_212x520_0.4.3.rpk",
+      "versionCode": 8
+    },
+    "xmb10nfc": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_Band10_11_212x520_0.4.3.rpk",
+      "versionCode": 8
+    },
+    "xmb10p": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_BandPro_336x480_0.4.3.rpk",
+      "versionCode": 8
+    },
+    "xmb11": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_Band10_11_212x520_0.4.3.rpk",
+      "versionCode": 8
+    },
+    "xmb11nfc": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_Band10_11_212x520_0.4.3.rpk",
+      "versionCode": 8
+    },
+    "xmb9": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_Band9_192x490_0.4.3.rpk",
+      "versionCode": 8
+    },
+    "xmb9p": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_BandPro_336x480_0.4.3.rpk",
+      "versionCode": 8
+    },
+    "xmws541": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_S5_41_466x466_0.4.3.rpk",
+      "versionCode": 8
+    },
+    "xmws5": {
+      "version": "0.4.3",
+      "file_name": "downloads/FishingJoy_S5_46_480x480_0.4.3.rpk",
+      "versionCode": 8
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
